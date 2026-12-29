@@ -107,3 +107,8 @@ footer{display:flex;justify-content:center;align-items:center;gap:14px;padding:5
   .js .revelar{opacity:1;translate:0 0}
   .degradado{background-position:0}
 }
+/* Fondo oscuro fijo (iPhone) */
+:root { color-scheme: dark; }
+html, body, .hero { background-color: #0b0a1a; }
+#particulas { background: transparent; }
+#escribiendo { color: #ffffff; }
