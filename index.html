@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ideasDev | Tu sitio, mi desarrollo</title>
+  <meta name="description" content="Páginas web, tiendas online y sistemas de turnos a medida para comercios. ideasDev: tu sitio, mi desarrollo.">
+  <link rel="icon" href="logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+  <div class="progreso" id="progreso"></div>
+
+  <header class="header">
+    <a href="#inicio" class="marca"><img src="logo.svg" alt="" width="40" height="40"><span>ideas<b>Dev</b></span></a>
+    <button class="menu-btn" id="menuBtn" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><i></i><i></i><i></i></button>
+    <nav id="menu">
+      <a href="#servicios">Servicios</a>
+      <a href="#demo">Probalo</a>
+      <a href="#proceso">Cómo trabajo</a>
+      <a href="#contacto" class="btn btn-chico">Hablemos</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <canvas id="particulas" aria-hidden="true"></canvas>
+      <div class="hero-texto">
+        <p class="etiqueta">Programadora freelance full stack</p>
+        <h1>Tu sitio,<br><span class="degradado">mi desarrollo.</span></h1>
+        <p class="bajada">Creo <span id="escribiendo">páginas web</span><span class="cursor" aria-hidden="true">|</span><br>para que tu comercio venda más.</p>
+        <div class="acciones">
+          <a href="#contacto" class="btn">Quiero mi web</a>
+          <a href="#demo" class="btn btn-borde">Ver mi negocio online</a>
+        </div>
+      </div>
+      <div class="codigo" aria-hidden="true">
+        <div class="puntos"><i></i><i></i><i></i><span>tu-negocio.js</span></div>
+<pre><code><em>const</em> tuNegocio = {
+  web: <s>"a medida"</s>,
+  celular: <em>true</em>,
+  whatsapp: <em>true</em>,
+  abierto: <s>"las 24 horas"</s>
+};
+
+lanzar(tuNegocio); 🚀</code></pre>
+      </div>
+    </section>
+
+    <div class="cinta" aria-hidden="true"><div>
+      <span>Locales de ropa ✦ Peluquerías ✦ Salones de uñas ✦ Hoteles ✦ Canchas de pádel ✦ Emprendimientos ✦&nbsp;</span>
+      <span>Locales de ropa ✦ Peluquerías ✦ Salones de uñas ✦ Hoteles ✦ Canchas de pádel ✦ Emprendimientos ✦&nbsp;</span>
+    </div></div>
+
+    <section id="servicios" class="seccion">
+      <h2 class="revelar">Qué puedo hacer por vos</h2>
+      <div class="grilla">
+        <article class="tarjeta revelar"><div class="icono">🌐</div><h3>Páginas web</h3><p>Tu negocio con presencia propia: rápida, clara y lista para verse bien en el celular.</p></article>
+        <article class="tarjeta revelar"><div class="icono">🛍️</div><h3>Tiendas online</h3><p>Catálogo de productos y pedidos para que tus clientes compren a cualquier hora.</p></article>
+        <article class="tarjeta revelar"><div class="icono">📅</div><h3>Turnos y reservas</h3><p>Tus clientes eligen día y horario desde el celular, y vos ordenás tu agenda.</p></article>
+        <article class="tarjeta revelar"><div class="icono">⚙️</div><h3>Sistemas a medida</h3><p>Control de horarios, stock o lo que hoy llevás en un cuaderno.</p></article>
+      </div>
+    </section>
+
+      <section id="demo" class="seccion">
+      <h2 class="revelar">Imaginá tu negocio online</h2>
+      <p class="sub revelar">Escribí el nombre, elegí el rubro y un color. Mirá cómo cambia.</p>
+      <div class="demo">
+        <div class="panel revelar">
+          <label for="nombre">Nombre de tu negocio</label>
+          <input id="nombre" maxlength="24" placeholder="Ej: Moda Luna" autocomplete="off">
+          <label for="rubro">Rubro</label>
+          <select id="rubro">
+            <option value="ropa">Local de ropa</option>
+            <option value="peluqueria">Peluquerías</option>
+            <option value="hotel">Hoteles</option>
+            <option value="empresas">Empresas (control de empleados)</option>
+            <option value="ecommerce">E-commerce</option>
+            <option value="pagos">Gestión de pagos</option>
+          </select>
+          <span class="rotulo">Color de tu marca</span>
+          <div class="colores">
+            <button type="button" style="--c:#f7b6cf" data-color="#f7b6cf" aria-label="Rosa pastel" aria-pressed="true"></button>
+            <button type="button" style="--c:#cdbdf6" data-color="#cdbdf6" aria-label="Lavanda" aria-pressed="false"></button>
+            <button type="button" style="--c:#b5e5cf" data-color="#b5e5cf" aria-label="Menta" aria-pressed="false"></button>
+            <button type="button" style="--c:#ffd0b0" data-color="#ffd0b0" aria-label="Durazno" aria-pressed="false"></button>
+            <button type="button" style="--c:#bcdcf8" data-color="#bcdcf8" aria-label="Celeste" aria-pressed="false"></button>
+            <button type="button" style="--c:#fbe7a1" data-color="#fbe7a1" aria-label="Vainilla" aria-pressed="false"></button>
+          </div>
+        </div>
+        <div class="telefono revelar" id="telefono">
+          <div class="pantalla">
+            <div class="app-barra"><strong id="vNombre">Tu negocio</strong><span aria-hidden="true">☰</span></div>
+            <div class="app-portada"><p id="vTitulo"></p><small id="vDetalle"></small></div>
+            <ul class="app-lista" id="vItems"></ul>
+            <span class="boton-falso" id="vBoton"></span>
+            <small class="app-nota">Datos de ejemplo</small>
+          </div>
+        </div>
+      </div>
+    </section>
+ 
+
+    <section id="proceso" class="seccion">
+      <h2 class="revelar">Cómo trabajo</h2>
+      <ol class="pasos">
+        <li class="revelar"><h3>Charlamos</h3><p>Me contás de tu negocio y qué necesitás.</p></li>
+        <li class="revelar"><h3>Diseño</h3><p>Te muestro cómo se va a ver antes de programarlo.</p></li>
+        <li class="revelar"><h3>Desarrollo</h3><p>Construyo tu sitio y revisamos juntos los avances.</p></li>
+        <li class="revelar"><h3>Publicación</h3><p>Tu web sale al aire y te explico cómo usarla.</p></li>
+      </ol>
+    </section>
+
+    <section id="contacto" class="seccion">
+      <h2 class="revelar">¿Tenés una idea? <span class="degradado">Desarrollémosla.</span></h2>
+      <form class="formulario revelar" id="formulario">
+        <label for="cNombre">Tu nombre</label>
+        <input id="cNombre" required autocomplete="name">
+        <label for="cMensaje">¿Qué necesitás?</label>
+        <textarea id="cMensaje" rows="4" required></textarea>
+        <button class="btn" type="submit">Enviar por WhatsApp</button>
+        <p id="aviso" role="status"></p>
+        <p class="enlaces" id="enlaces"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer><img src="logo.svg" alt="" width="32" height="32"><p><b>ideasDev</b> · Tu sitio, mi desarrollo.<br>© <span id="anio"></span></p></footer>
+  <script src="script.js"></script>
+</body>
+</html>
