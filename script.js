@@ -92,6 +92,7 @@ $('#formulario').addEventListener('submit', (e) => {
     return;
   }
   const texto = `Hola ideasDev, soy ${$('#cNombre').value}. ${$('#cMensaje').value}`;
+    if (typeof gtag === 'function') gtag('event', 'generate_lead');
   window.open(`https://wa.me/${CONTACTO.whatsapp}?text=${encodeURIComponent(texto)}`, '_blank', 'noopener');
 });
 [[CONTACTO.email, `mailto:${CONTACTO.email}`, 'Email'],
